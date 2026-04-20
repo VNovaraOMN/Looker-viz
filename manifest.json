@@ -1,0 +1,8 @@
+{
+  "name": "Rounded Bar Chart",
+  "organization": "OpenMind Networks",
+  "description": "Rounded bar chart visualisation",
+  "logoUrl": "https://raw.githubusercontent.com/twbs/icons/main/icons/graph-up.svg",
+  "packageUrl": "https://vnovaraomn.github.io/Looker-viz/",
+  "devMode": true
+}
